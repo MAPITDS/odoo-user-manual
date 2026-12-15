@@ -1,7 +1,7 @@
-# <img src="../../icon_modul/ga_request.png" width="36" style="vertical-align: middle; margin-right: 12px; filter: brightness(0.9);"> Alur Pembuatan Target  Visit Customer
+    # <img src="../../icon_modul/sales_target.png" width="36" style="vertical-align: middle; margin-right: 12px; filter: brightness(0.9);"> Alur Pembuatan Target  Visit Customer
 
-Halaman ini menjelaskan langkah-langkah standar pendataan untuk mengelola dan mengatur aset-aset statis *Asset GA*.
-**Asset GA** > **Asset** > **Confirm**
+Halaman ini menjelaskan langkah-langkah standar pendataan untuk mengelola dan mengatur target customer universal dalam periode yang telah ditentukan *Target Visit Customer* yang dapat mempengaruhi pemilihan Customer Universal pada modul *Activity*, *Advance*, dan *CRM*.
+
 
 ## 1. Membuat Data Target Visit C60
 
@@ -10,8 +10,8 @@ Halaman ini menjelaskan langkah-langkah standar pendataan untuk mengelola dan me
 3. Pilih nama sales pada kolom **Sales Person**, sistem akan otomatis terisi **Region**.
 4. Masukkan tanggal periode mulai **Start Date** dan tanggal berakhir **End Date**.
 
-![Contoh Pengisian Form Asset GA](../dept_hr/images/ga_asset_header.png)
-<center><em>Gambar 1 : Tampilan pengisian form pada Asset GA.</em></center>
+![Contoh Pengisian Form Target Customer](../dept_hr/images/ga_asset_header.png)
+<center><em>Gambar 1 : Tampilan pengisian form pada Target Customer.</em></center>
 
 ---
 
@@ -26,8 +26,8 @@ Pada tab **Visit Details**  masukkan semua target customer harus terisi 60 custo
 5. Jika sudah selesai klik **Save**, dan data masih bisa dirubah selama belum di *Approve* oleh *RSM*.
 6. Jika sudah sesuai dan benar maka klik buttom **Submit Draft**.
 
-![Contoh Pengisian Asset Kendaraan](../dept_sales/images/ga_asset_vehicle.png)
-<center><em>Gambar 2 : Tampilan pengisian asset kendaraan.</em></center>
+![Contoh Pengisian Visit Details(../dept_sales/images/ga_asset_vehicle.png)
+<center><em>Gambar 2 : Tampilan pengisian pemilihan customer dan target pada tab visit details.</em></center>
 
 ---
 
@@ -35,8 +35,8 @@ Pada tab **Visit Details**  masukkan semua target customer harus terisi 60 custo
 
 Pada state **To Be Approve** yang akan menyetujui pengajuan yaitu *RSM* yang mempunyai akses dengan mengecek kebenaran data nya dan jika sudah sesuai maka klik tombol **Submit To Approve**.
 
-![Contoh Pengisian Asset Kendaraan](../dept_sales/images/ga_asset_vehicle.png)
-<center><em>Gambar 2 : Tampilan pengisian asset kendaraan.</em></center>
+![Contoh Melakukan Konfirmasi](../dept_sales/images/ga_asset_vehicle.png)
+<center><em>Gambar 2 : Tampilan tombol konfirmasi.</em></center>
 
 ---
 
@@ -44,32 +44,42 @@ Pada state **To Be Approve** yang akan menyetujui pengajuan yaitu *RSM* yang mem
 
 Pada state **Running** merupakan periode bulan yang sedang berjalan, apabila ada nya perubahan pada customer maka yang dapat merubah hanyalah *RSM*. Untuk melihat data **CRM Lead** dan **CRM Value** maka *RSM* harus mengklik tombol **Get Data**.
 
-![Contoh Pengisian Asset Kendaraan](../dept_sales/images/ga_asset_vehicle.png)
-<center><em>Gambar 2 : Tampilan pengisian asset kendaraan.</em></center>
+![Contoh Melakukan Pengambilan Data](../dept_sales/images/ga_asset_vehicle.png)
+<center><em>Gambar 2 : Tampilan tombol get data.</em></center>
 
 ---
 
-## 5. Menunggu Konfirmasi
+## 5. Menyelesaikan Form Periode Selesai
 
-Pada state **Confirm** yang akan menyetujui pengajuan yaitu *Admin* yang mempunyai akses dengan mengecek kebenaran data nya dan jika sudah sesuai maka klik tombol **Confirm**.
+Ketika state **Running** jika periode yang dipilih telah selesai maka klik tombol **Close Running**.
 
-![Contoh Pengisian Asset Kendaraan](../dept_sales/images/ga_asset_vehicle.png)
-<center><em>Gambar 2 : Tampilan pengisian asset kendaraan.</em></center>
+![Contoh Melakukan Penutupan Data](../dept_sales/images/ga_asset_vehicle.png)
+<center><em>Gambar 2 : Tampilan tombol close data.</em></center>
 
 
 ## 📝 Referensi Tambahan
 
 ### SOP Harian (Checklist)
-* <input type="checkbox"> **Memastikan Asset yang masukkan** sudah sesuai dan benar.
-* <input type="checkbox"> **Memastikan tipe dan harga yang dimasukkan** sudah sesuai dan benar.
-* <input type="checkbox"> **Memastikan lokasi dan nama pengguna asset** sudah sesuai dan benar.
+* <input type="checkbox"> **Memastikan customer yang dimasukkan** sudah sesuai dan benar.
+* <input type="checkbox"> **Memastikan kelas target customer** sudah sesuai dan benar.
+* <input type="checkbox"> **Memastikan periode yang dipilih** sudah sesuai dan benar.
 
 
 ### Fitur Berdasarkan Hak Akses
 === "User"
-    - Dapat melihat data seluruh asset pada modul.
-    - Tidak dapat membuat asset baru. 
+    - Hanya dapat melihat data pengguna yang telah dibuat.
+    - Membuat target customer baru. 
 
-=== "Admin"
-    - Dapat membuat *Asset GA* baru dan dapat melihat keseluruhan data Asset pada modul.
-    - Dapat melakukan action *Confirm* untuk mengkonfirmasi bahwa data tersebut sudah sesuai.
+=== "RSM"
+    - Memiliki tombol *APPROVE* untuk mengkonfirmasi bahwa data tersebut sudah sesuai.
+    - Dapat melakukan action *Edit* untuk merubah data customer ketika status *Running*.
+    - Memiliki tombol *Get Data* untuk melihat data CRM Lead dan CRM Value berdasarkan customer dan periode yang dipilih.
+    - Dapat melihat data user dan area masing-masing.
+
+=== "SAS"
+    - Hanya dapat melihat keseluruhan data target customer pada modul.
+   
+
+??? info "What Next?"
+    Setelah *NS* sudah dilakukan *Convert to SO* selanjutnya dokumen akan masuk ke Modul *Activity*.
+    [Lanjut ke Modul Activity:octicons-arrow-right-16:](../dept_all/activity.md)
