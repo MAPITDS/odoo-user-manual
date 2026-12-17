@@ -10,7 +10,7 @@ Halaman ini menjelaskan langkah-langkah standar pendataan untuk mengelola dan me
 3. Pilih nama sales pada kolom **Sales Person**, sistem akan otomatis terisi **Region**.
 4. Masukkan tanggal periode mulai **Start Date** dan tanggal berakhir **End Date**.
 
-![Contoh Pengisian Form Target Customer](../dept_hr/images/ga_asset_header.png)
+![Contoh Pengisian Form Target Customer](../dept_hr/images/target_c60_header.png)
 <center><em>Gambar 1 : Tampilan pengisian form pada Target Customer.</em></center>
 
 ---
@@ -26,7 +26,7 @@ Pada tab **Visit Details**  masukkan semua target customer harus terisi 60 custo
 5. Jika sudah selesai klik **Save**, dan data masih bisa dirubah selama belum di *Approve* oleh *RSM*.
 6. Jika sudah sesuai dan benar maka klik buttom **Submit Draft**.
 
-![Contoh Pengisian Visit Details(../dept_sales/images/ga_asset_vehicle.png)
+![Contoh Pengisian Visit Details](../dept_sales/images/target_c60_visit.png)
 <center><em>Gambar 2 : Tampilan pengisian pemilihan customer dan target pada tab visit details.</em></center>
 
 ---
@@ -35,7 +35,7 @@ Pada tab **Visit Details**  masukkan semua target customer harus terisi 60 custo
 
 Pada state **To Be Approve** yang akan menyetujui pengajuan yaitu *RSM* yang mempunyai akses dengan mengecek kebenaran data nya dan jika sudah sesuai maka klik tombol **Submit To Approve**.
 
-![Contoh Melakukan Konfirmasi](../dept_sales/images/ga_asset_vehicle.png)
+![Contoh Melakukan Konfirmasi](../dept_sales/images/target_c60_approve.png)
 <center><em>Gambar 2 : Tampilan tombol konfirmasi.</em></center>
 
 ---
@@ -44,7 +44,7 @@ Pada state **To Be Approve** yang akan menyetujui pengajuan yaitu *RSM* yang mem
 
 Pada state **Running** merupakan periode bulan yang sedang berjalan, apabila ada nya perubahan pada customer maka yang dapat merubah hanyalah *RSM*. Untuk melihat data **CRM Lead** dan **CRM Value** maka *RSM* harus mengklik tombol **Get Data**.
 
-![Contoh Melakukan Pengambilan Data](../dept_sales/images/ga_asset_vehicle.png)
+![Contoh Melakukan Pengambilan Data](../dept_sales/images/target_c60_get.png)
 <center><em>Gambar 2 : Tampilan tombol get data.</em></center>
 
 ---
@@ -53,7 +53,7 @@ Pada state **Running** merupakan periode bulan yang sedang berjalan, apabila ada
 
 Ketika state **Running** jika periode yang dipilih telah selesai maka klik tombol **Close Running**.
 
-![Contoh Melakukan Penutupan Data](../dept_sales/images/ga_asset_vehicle.png)
+![Contoh Melakukan Penutupan Data](../dept_sales/images/target_c60_get.png)
 <center><em>Gambar 2 : Tampilan tombol close data.</em></center>
 
 
